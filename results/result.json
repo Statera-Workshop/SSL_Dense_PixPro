@@ -1,0 +1,17 @@
+{
+ "name": "ssl_pixpro",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no loss decrease",
+ "metric": "seg-probe val mIoU (19 classes)",
+ "value": 0.1847,
+ "chance": 0.1503,
+ "first10_loss": -0.75486,
+ "last10_loss": -0.71239,
+ "gpu_h": 0.09,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 14:20",
+ "notes": "PixPro (Xie et al. 2021): pixel propagation module (sharpened cosine similarity, gamma 2, 1x1 transform) on the online map vs the momentum target; positive pixel pairs = source-image distance < 0.7 cell; momentum 0.99. Workshop: ResNet-18 layer3 map (paper: ResNet-50 C5 + FPN option); pre-training 4000 steps x 32; probe 1500 steps, 5027 train / 2981 val frames; seed 777"
+}
