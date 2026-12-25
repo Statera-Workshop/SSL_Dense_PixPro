@@ -21,6 +21,7 @@
 - seg-probe val mIoU (19 classes): **0.1847** (reference: 0.1503)
 - Training loss, first 10 % -> last 10 % of steps: -0.75486 -> -0.71239
 - Re-check with 3x training steps: **fail** - seg-probe val mIoU (19 classes) = 0.209 (reference 0.1503)
+- Re-check with 10x training steps: **fail** - seg-probe val mIoU (19 classes) = 0.2281 (reference 0.1503)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
